@@ -2,6 +2,8 @@
 
 **Learn trees from the root up.** An interactive tree data structure visualizer with step-by-step playback and a practice mode, built with React and TypeScript. The interface is in Persian.
 
+**[Live demo](https://sajedeh-dev.github.io/Rooted/)**
+
 یادگیری تعاملی درخت‌ها در درس ساختمان داده: مفاهیم پایه، پیمایش، BST، AVL، Heap و Deap.
 
 - **تماشا:** هر الگوریتم قدم‌به‌قدم پخش می‌شود؛ همراه با توضیح فارسی، خط فعال کد پایتون و وضعیت پشته، صف یا آرایه.
@@ -16,6 +18,8 @@ npm run dev
 ```
 
 `npm test` تست الگوریتم‌ها را اجرا می‌کند و `npm run build` خروجی نهایی را در `dist` می‌سازد.
+
+`npm run deploy` بعد از تست و ساخت، نسخهٔ تازه را روی GitHub Pages منتشر می‌کند.
 
 ## معماری
 
